@@ -2,6 +2,9 @@
 
 > English: [README.md](README.md)
 
+> **本 fork 的 K90pm 定制**：新增 [`k90pm/`](k90pm/README_ZH.md) —— Redmi K90 Pro Max（`myron` / `6.12.69-android16-6-g43b5ab7e247d`）PC 侧 adb 一键临时 root 脚本，只做 `timer2 -> Nova ksud late-load` 拿 uid=0，不带模块/隐藏层/软重启。用法：`bash k90pm/oneclick-root.sh`。
+
+
 为尚未修补 GhostLock（CVE-2026-43499）或 InfinityCore Timer（CVE-2026-98260）漏洞的 5.10 ~ 6.12 安卓内核提供临时 root。
 由于可用路线增加从 r12 发布起更名为 Sesame ，寓意芝麻开门。
 
