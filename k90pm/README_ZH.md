@@ -1,5 +1,7 @@
 # k90pm 一键临时 root（Sesame fork 定制）
 
+手机端 App：`k90pm-app/`（说明见 [`k90pm-app/README_ZH.md`](../k90pm-app/README_ZH.md)，预构建 APK：`k90pm-app/k90pm-root.apk`，包名 `com.k90pm.temproot`）。装好后手机点一下即可提权+验收（前提：Shizuku 服务已运行、SukiSU Nova 已安装）。
+
 基于 [Sesame](https://github.com/Haoyu-UT/sesame-root)（Apache-2.0）的 Redmi K90 Pro Max 精简分支：
 只保留「本次开机内拿到 uid=0」这一条能力，不装模块、不起 Zygisk/Shamiko、不软重启、不写任何分区。
 
